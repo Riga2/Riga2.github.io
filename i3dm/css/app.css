@@ -57,10 +57,11 @@ a:focus {
 
 .project-header h2 small {
     display: inline-block;
-    margin-top: 9px;
-    color: #7a8490;
-    font-size: 16px;
-    font-weight: 400;
+    margin-top: 12px;
+    color: var(--accent-dark);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
 }
 
 .author-row {
